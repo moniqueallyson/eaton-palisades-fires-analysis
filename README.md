@@ -6,12 +6,15 @@
 
 ## About 
 
+12-02-26: This repo has been updated to include [Social dimensions of Eaton and Palisades fires](https://meds-eds-220.github.io/MEDS-eds-220-course/discussion-sections/ds8-eji-eaton-palisades.html).
+
 This repository contains the materials for the [fourth homework assignment](https://meds-eds-220.github.io/MEDS-eds-220-course/assignments/assignment4-palisades-eaton-fires.html) for [EDS 220: Working with Environmental Datasets](https://bren.ucsb.edu/courses/eds-220), a course that is part of the Master of Environmental Data Science program completed at the Bren School of Environmental Science and Management.
 
 Satellite data from instruments (E.g. Landsat) are used to create false color imagery by assigning infrared bands to visible colors which highlight important aspects like vegetation health, burn severity, and the extent of fire scars that assist researchers and land managers to assess recovery efforts, identify high-risk areas, and plan restoration strategies.
 
+The 2024 Environmental Justice Index produced by the Centers of Disease Control and PRevention (CDC) and Agency for Toxic Substances and Disease Registry (ASTDR). It is a place-based tool that  measures the impacts of environmental burden focusing on human health and equity. 
 
-The homework assignment focuses on the Palisades and Eaton fires, foothill, and coastal wildland-urban zones in Los Angeles County, that occurred almost simultaneously around the start of January in 2025. From the two fires, thousands of homes were destroyed and displaced tens of thousands of residents, as well as inflicting ecological and infrastructural damage.
+The homework assignment focuses on the Palisades and Eaton fires, foothill, and coastal wildland-urban zones in Los Angeles County, that occurred almost simultaneously around the start of January in 2025. From the two fires, thousands of homes were destroyed and displaced tens of thousands of residents, as well as inflicting ecological and infrastructural damage. In addition to the first task from the [EDS 220 Final Project](https://meds-eds-220.github.io/MEDS-eds-220-course/assignments/final-project.html), there is a social analysis on the impact of communities affected by the Palisades or Eaton fires.
 
 
 For this assignment, the final output should be a false color image of the Eaton and Palisades fire through remote sensing data highlighting the fire scar. The importance of the assignment is to explore how data visualization and coding support environmental monitoring.
@@ -32,12 +35,13 @@ For this assignment, the final output should be a false color image of the Eaton
 eds220-hwk4
 ├── hwk4-task2-false-color-hernandez.ipynb
 ├── image
+├── notebooks
 ├── LICENSE
 └── README.md
 
 ```
 
-The `data` for both `landsat8` as well as the fire perimeter which represent both `Palisades` and `Eaton` are not housed here due to the file size. Though, details below can be read to acquire through an independent search.
+The `data` for both `landsat8` as well as the fire perimeter which represent both `Palisades`, `Eaton`, and as well as the EJ Index are not housed here due to the file size. Though, details below can be read to acquire through an independent search. 
 
 The ipynb that contains the code is called `hwk4-task2-false-color-hernandez.ipynb`.
 
